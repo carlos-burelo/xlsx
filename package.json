@@ -1,0 +1,58 @@
+{
+  "name": "@coatl/xlsx",
+  "version": "1.0.0",
+  "description": "Modern TypeScript XLSX library with optimal dependencies and high performance",
+  "type": "module",
+  "module": "./xlsx.js",
+  "main": "./xlsx.js",
+  "types": "./xlsx.d.ts",
+  "exports": {
+    ".": {
+      "types": "./xlsx.d.ts",
+      "import": "./xlsx.js",
+      "require": "./xlsx.js"
+    }
+  },
+  "files": [
+    "xlsx.js",
+    "xlsx.d.ts",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "test": "node tests/write.test.js && node tests/read.test.js && node tests/formulas.test.js",
+    "prepublishOnly": "pnpm run build"
+  },
+  "keywords": [
+    "xlsx",
+    "excel",
+    "typescript",
+    "spreadsheet",
+    "office",
+    "workbook",
+    "cell",
+    "formula"
+  ],
+  "author": "Carlos Burelo <carlosfernandoburelo@gmail.com>",
+  "license": "MIT",
+  "homepage": "https://github.com/carlos-burelo/xlsx#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/carlos-burelo/xlsx.git"
+  },
+  "bugs": {
+    "url": "https://github.com/carlos-burelo/xlsx/issues"
+  },
+  "dependencies": {
+    "fast-xml-parser": "^4.4.1",
+    "fflate": "^0.8.2"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "typescript": "^5.5.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

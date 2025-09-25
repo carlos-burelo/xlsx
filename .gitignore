@@ -1,0 +1,8 @@
+node_modules/
+.old/
+*.xlsx
+*.log
+.DS_Store
+dist/
+coverage/
+xlsx.js
