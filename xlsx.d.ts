@@ -83,4 +83,4 @@ export declare class SheetProxy {
     range(startAddr: string, endAddr: string, values: CellValue[][], style?: StyleInfo): SheetProxy;
     bulkSet(data: CellValue[][], startAddr?: string, style?: StyleInfo): SheetProxy;
 }
-export {};
+export default Excel;

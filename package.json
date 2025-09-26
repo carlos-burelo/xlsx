@@ -1,17 +1,18 @@
 {
   "name": "@coatl/xlsx",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Modern TypeScript XLSX library with optimal dependencies and high performance",
   "type": "module",
-  "module": "./xlsx.js",
   "main": "./xlsx.js",
+  "module": "./xlsx.js",
   "types": "./xlsx.d.ts",
   "exports": {
     ".": {
       "types": "./xlsx.d.ts",
       "import": "./xlsx.js",
-      "require": "./xlsx.js"
-    }
+      "default": "./xlsx.js"
+    },
+    "./package.json": "./package.json"
   },
   "files": [
     "xlsx.js",
@@ -22,7 +23,7 @@
   "scripts": {
     "build": "tsc",
     "test": "node tests/write.test.js && node tests/read.test.js && node tests/formulas.test.js",
-    "prepublishOnly": "pnpm run build"
+    "prepublishOnly": "pnpm run build && pnpm test"
   },
   "keywords": [
     "xlsx",

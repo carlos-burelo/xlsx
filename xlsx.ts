@@ -919,3 +919,5 @@ export class SheetProxy {
     return this
   }
 }
+
+export default Excel
